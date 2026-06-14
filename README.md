@@ -3,6 +3,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Zero-Dollar-LLM-Models?style=for-the-badge&color=00c6ff)](https://github.com/ishandutta2007/Awesome-Zero-Dollar-LLM-Models/network/members)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103&style=for-the-badge)](https://github.com/ellerbrock/open-source-badges/)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 <p align="center">
   <img src="banner.svg" alt="Awesome Zero Dollar LLM Models Banner" width="800">
