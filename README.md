@@ -41,3 +41,17 @@ A curated list of highly capable Large Language Models (LLMs) that you can use f
 
 ### Workflow & UI Builders
 *   [AnythingLLM](https://anythingllm.com) – Zero-cost, open-source software to build autonomous workflows and local RAG agents.
+
+
+## 📈 Star History
+
+<div align="center">
+   <a href="https://www.star-history.com/?repos=ishandutta2007%2FAwesome-Zero-Dollar-LLM-Models&type=date&legend=bottom-right">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Zero-Dollar-LLM-Models&type=date&theme=dark&legend=bottom-right" />
+      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Zero-Dollar-LLM-Models&type=date&legend=bottom-right" />
+      <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Zero-Dollar-LLM-Models&type=date&legend=bottom-right" />
+    </picture>
+   </a>
+</div>
+
