@@ -1,12 +1,26 @@
-# Awesome-Zero-Dollar-LLM-Models
-## 14 Free-Tier and Open-Weight LLM Models ($0/Month)
+# 🚀 Awesome Zero-Dollar LLM Models
+[![GitHub stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Dollar-LLM-Models?style=for-the-badge&color=ffd700)](https://github.com/ishandutta2007/Awesome-Zero-Dollar-LLM-Models/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Zero-Dollar-LLM-Models?style=for-the-badge&color=00c6ff)](https://github.com/ishandutta2007/Awesome-Zero-Dollar-LLM-Models/network/members)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103&style=for-the-badge)](https://github.com/ellerbrock/open-source-badges/)
 
-A curated list of highly capable Large Language Models (LLMs) that you can use for $0 per month. This list is divided into cloud-hosted APIs with free tiers (subject to rate limits) and open-weight models you can run locally on your own hardware for unlimited free use.
+<p align="center">
+  <img src="banner.svg" alt="Awesome Zero Dollar LLM Models Banner" width="800">
+</p>
+
+## 🌟 14 Free-Tier and Open-Weight LLM Models ($0/Month)
+
+**A curated list of highly capable Large Language Models (LLMs) that you can use for $0 per month.** 💸
+
+This directory is meticulously divided into **Cloud-Hosted APIs** with generous free tiers and **Open-Weight Models** you can deploy locally on consumer hardware for unlimited free use. 
+
+> [!TIP]
+> **SEO Keywords:** Free LLM, Open Source AI, Zero Cost Models, Local LLM, Gemini Free API, Llama 3.3, Qwen 3, Mistral, Gemma 4, DeepSeek, AI Developer Tools.
 
 ---
 
 ## ☁️ Cloud-Hosted Models ($0/Month Freemium APIs)
-*These providers offer free API access or generous trial tiers, though they typically implement rate limits (e.g., requests per minute).*
+*Seamlessly integrate world-class intelligence into your apps without the monthly subscription overhead. These providers offer free API access or generous trial tiers.* ⚡
 
 | Model | Description | First Used (Year) | Paper / Source |
 | :--- | :--- | :--- | :--- |
@@ -16,8 +30,10 @@ A curated list of highly capable Large Language Models (LLMs) that you can use f
 | **gpt-oss-120b** | An open-weight, tool-calling frontier model accessible via [OpenRouter](https://openrouter.ai). | 2025 | [arXiv:2508.10925](https://arxiv.org/abs/2508.10925) |
 | **gpt-oss-20b** | A general-purpose open-weight model available on OpenRouter. | 2025 | [arXiv:2508.10925](https://arxiv.org/abs/2508.10925) |
 
+---
+
 ## 💻 Local Models ($0/Month via Consumer Hardware)
-*These models are completely free to download and run on your machine without rate limits or token charges.*
+*Total privacy and zero latency. These models are completely free to download and run on your machine without rate limits or token charges.* 🏠
 
 | Model | Description | First Used (Year) | Paper / Source |
 | :--- | :--- | :--- | :--- |
@@ -35,21 +51,24 @@ A curated list of highly capable Large Language Models (LLMs) that you can use f
 
 ## 🛠️ Recommended Developer Tools
 
-### Cloud API Gateways
+### 🌐 Cloud API Gateways
 *   [Google AI Studio](https://google.com) – Get free API keys for Gemini models.
 *   [OpenRouter Free Models](https://openrouter.aimodels/?q=free) – Access multiple open-source models under a unified free API.
 
-### Local LLM Runners
+### 🤖 Local LLM Runners
 *   [Ollama](https://ollama.com) – Lightweight, CLI-based tool to run models locally on macOS, Linux, and Windows.
 *   [LM Studio](https://lmstudio.ai) – Graphical user interface (GUI) for discovering, downloading, and running local LLMs.
 
-### Workflow & UI Builders
+### 🏗️ Workflow & UI Builders
 *   [AnythingLLM](https://anythingllm.com) – Zero-cost, open-source software to build autonomous workflows and local RAG agents.
 
+---
 
 ## 📈 Star History
 
 <div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHJqZ3Q1eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4JmVwPXYxX2ludGVybmFsX2dpZl9ieV9pZCZjdD1n/3o7TKSjPQC1Q7UsC88/giphy.gif" width="300" alt="Animated Growth">
+  <br>
    <a href="https://www.star-history.com/?repos=ishandutta2007%2FAwesome-Zero-Dollar-LLM-Models&type=date&legend=bottom-right">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ishandutta2007/Awesome-Zero-Dollar-LLM-Models&type=date&theme=dark&legend=bottom-right" />
@@ -58,4 +77,5 @@ A curated list of highly capable Large Language Models (LLMs) that you can use f
     </picture>
    </a>
 </div>
+
 
