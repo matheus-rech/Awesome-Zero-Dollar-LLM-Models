@@ -72,17 +72,20 @@ In an era of rising subscription costs, these models offer:
 ## 💻 Local Models ($0/Month via Consumer Hardware)
 *Total privacy and zero latency. These models are completely free to download and run on your machine.* 🏠
 
-| Model | Description | First Used (Year) | Paper / Source | Download (Hugging Face) |
-| :--- | :--- | :--- | :--- | :--- |
-| **Llama 3.3 8B** | Meta’s incredibly efficient general-purpose and coding assistant. | 2025 | [Technical Report](https://ai.meta.com/blog/meta-llama-3-3-70b/) | [meta-llama](https://huggingface.co/meta-llama) |
-| **Qwen 3 7B** | Alibaba’s highly capable coding and multilingual reasoning model. | 2025 | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) | [Qwen](https://huggingface.co/Qwen) |
-| **Qwen 3.5 9B** | An upgraded, powerful sidekick model for general coding tasks. | 2026 | [Technical Report](https://qwen.ai/blog/qwen3.5) | [Qwen](https://huggingface.co/Qwen) |
-| **Qwen 3.6-plus** | Optimized for larger conversational and analytical workloads. | 2026 | [Technical Report](https://qwen.ai/blog/qwen3.6) | [Qwen](https://huggingface.co/Qwen) |
-| **Mistral Small 3 7B** | Ideal for speed and fast iteration in local development environments. | 2025 | [Technical Report](https://mistral.ai/news/ministral-3/) | [mistralai](https://huggingface.co/mistralai) |
-| **Gemma 4 31B** | A premium-quality open model from Google DeepMind. | 2026 | [Technical Report](https://blog.google/technology/ai/gemma-4-release/) | [google](https://huggingface.co/google) |
-| **Gemma 4 26B A4B** | A powerful local model favored for its speed and context handling. | 2026 | [Technical Report](https://blog.google/technology/ai/gemma-4-release/) | [google](https://huggingface.co/google) |
-| **DeepSeek-R1 Distill Qwen 32B** | A logic and reasoning machine based on the R1 architecture. | 2025 | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) | [deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
-| **Hermes 3 Llama 3.1 405B** | A massive model designed for highly complex text processing. | 2024 | [arXiv:2408.11857](https://arxiv.org/abs/2408.11857) | [NousResearch](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B) |
+> [!NOTE]
+> **VRAM Requirements:** Estimated for **4-bit (Q4) quantization**, which is the standard for running larger models on consumer GPUs. Actual usage may vary with context length.
+
+| Model | Description | First Used (Year) | VRAM Required | Paper / Source | Download (Hugging Face) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Llama 3.3 8B** | Meta’s incredibly efficient general-purpose and coding assistant. | 2025 | ~6 GB | [Technical Report](https://ai.meta.com/blog/meta-llama-3-3-70b/) | [meta-llama](https://huggingface.co/meta-llama) |
+| **Qwen 3 7B** | Alibaba’s highly capable coding and multilingual reasoning model. | 2025 | ~5 GB | [arXiv:2505.09388](https://arxiv.org/abs/2505.09388) | [Qwen](https://huggingface.co/Qwen) |
+| **Qwen 3.5 9B** | An upgraded, powerful sidekick model for general coding tasks. | 2026 | ~7 GB | [Technical Report](https://qwen.ai/blog/qwen3.5) | [Qwen](https://huggingface.co/Qwen) |
+| **Qwen 3.6-plus** | Optimized for larger conversational and analytical workloads. | 2026 | ~12 GB | [Technical Report](https://qwen.ai/blog/qwen3.6) | [Qwen](https://huggingface.co/Qwen) |
+| **Mistral Small 3 7B** | Ideal for speed and fast iteration in local development environments. | 2025 | ~5 GB | [Technical Report](https://mistral.ai/news/ministral-3/) | [mistralai](https://huggingface.co/mistralai) |
+| **Gemma 4 31B** | A premium-quality open model from Google DeepMind. | 2026 | ~22 GB | [Technical Report](https://blog.google/technology/ai/gemma-4-release/) | [google](https://huggingface.co/google) |
+| **Gemma 4 26B A4B** | A powerful local model favored for its speed and context handling. | 2026 | ~18 GB | [Technical Report](https://blog.google/technology/ai/gemma-4-release/) | [google](https://huggingface.co/google) |
+| **DeepSeek-R1 Distill Qwen 32B** | A logic and reasoning machine based on the R1 architecture. | 2025 | ~22 GB | [arXiv:2501.12948](https://arxiv.org/abs/2501.12948) | [deepseek-ai](https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B) |
+| **Hermes 3 Llama 3.1 405B** | A massive model designed for highly complex text processing. | 2024 | ~240 GB | [arXiv:2408.11857](https://arxiv.org/abs/2408.11857) | [NousResearch](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B) |
 
 ---
 
